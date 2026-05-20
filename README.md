@@ -1,4 +1,4 @@
-# 🖥️ WIN11‑RDPWrap
+<img width="606" height="513" alt="image" src="https://github.com/user-attachments/assets/c510d1e8-0ad4-412e-91e6-cc6f37d2a151" /># 🖥️ WIN11‑RDPWrap
 ## Windows 11 远程桌面多用户并发解锁工具
 > 解除 Win11 系统远程桌面单用户限制，支持多账号同时远程登录，稳定适配 Win11 全版本
 
@@ -12,8 +12,16 @@
 2. 将最新 `rdpwrap.ini` 覆盖至以下目录：
    C:\Program Files\RDP Wrapper
 3. 打开 `RDPConf.exe`，**全部状态显示绿色**即部署成功
-4. 重启电脑，即可实现多用户同时远程桌面连接
 
+
+   
+4. 重启电脑 or
+   重启远程服务powershell管理员模式依次输入：
+   net stop TermService
+   net start TermService
+   即可实现多用户同时远程桌面连接
+
+   
 ### 🔄 配置文件更新地址
 rdpwrap.ini 最新适配文件（随系统版本更新）
 https://raw.githubusercontent.com/sebaxakerhtc/rdpwrap.ini/master/rdpwrap.ini
