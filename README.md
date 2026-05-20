@@ -17,7 +17,7 @@
    
 4. 重启电脑 or
    重启远程服务powershell管理员模式依次输入：
-   net stop TermService
+   net stop TermService和
    net start TermService
    即可实现多用户同时远程桌面连接
 
